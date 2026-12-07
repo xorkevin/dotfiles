@@ -192,6 +192,16 @@ config.keys = {
       one_shot = false,
     }),
   },
+  {
+    key = 'R',
+    mods = 'LEADER|CTRL|SHIFT',
+    action = wezterm.action.ResetTerminal,
+  },
+  {
+    key = 'R',
+    mods = 'LEADER|SHIFT',
+    action = wezterm.action.ResetTerminal,
+  },
   -- font size
   {
     key = '=',
